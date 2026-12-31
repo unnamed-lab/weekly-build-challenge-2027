@@ -1,0 +1,75 @@
+name: Showcase submission
+description: Submit your finished Weekly Build Challenge project for the Saturday showcase curation review.
+title: "Showcase — Week NN: "
+labels: ["showcase-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a **working deployed demo** of this week's challenge. Reviewers open the deployed URL first — if the core journey doesn't run, the entry can't be curated yet. See the [engineering standards](https://challenge.unnamedcodes.space/standards) and [CONTRIBUTING.md](https://github.com/unnamed-lab/weekly-build-challenge-2027/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: developer
+    attributes:
+      label: Developer / team name
+      description: How should you be credited on the showcase page?
+      placeholder: e.g. Adaeze O. (solo) / Team Kernel
+    validations:
+      required: true
+  - type: input
+    id: week
+    attributes:
+      label: Challenge week
+      description: Week number (1–52) and challenge title.
+      placeholder: e.g. Week 07 — Flash-Sale E-Commerce & Cart Reservation Engine
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Project title
+      placeholder: e.g. DropCart
+    validations:
+      required: true
+  - type: input
+    id: deployed
+    attributes:
+      label: Deployed demo URL
+      description: Live URL reviewers will open. Include seed/demo login instructions in the README if needed.
+      placeholder: https://…
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: Public source repository.
+      placeholder: https://github.com/…
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Screenshots or demo video
+      description: Links to real screenshots of the running app, or a short demo recording (≤5 min recommended).
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Engineering decisions (short)
+      description: Key architecture decisions, trade-offs, the hardest edge case from the brief, and known limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: Core user journey works on the deployed URL (not localhost, not placeholders)
+          required: true
+        - label: README has working setup steps, screenshots, decisions/trade-offs, and known limitations
+          required: true
+        - label: No secrets, tokens, or personal data in the repo or screenshots
+          required: true
+        - label: Critical business logic has automated tests and the test command is documented
+          required: true
+        - label: Reviewer can get in immediately (seed data / demo account / one-click demo)
+          required: true

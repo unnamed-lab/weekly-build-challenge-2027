@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Challenge & standards reference
+    url: https://challenge.unnamedcodes.space/standards
+    about: Read the engineering standards and judging rubric before submitting.
+  - name: Contribution guide
+    url: https://github.com/unnamed-lab/weekly-build-challenge-2027/blob/main/CONTRIBUTING.md
+    about: How showcase submissions and site contributions work.
