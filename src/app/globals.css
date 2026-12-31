@@ -81,6 +81,16 @@ body {
   color: #131310;
 }
 
+/* FigmaCursor (components/figma-cursor.tsx) replaces the native cursor on
+   fine pointers only; text-entry fields keep their native I-beam. */
+html.custom-cursor,
+html.custom-cursor * {
+  cursor: none !important;
+}
+html.custom-cursor :is(input, textarea, select, [contenteditable="true"]) {
+  cursor: auto !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
