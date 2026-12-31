@@ -32,6 +32,10 @@ pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm test:e2e
 - Keep the design system consistent: tokens in `src/app/globals.css`, real buttons/links, visible focus, AA contrast, light + dark themes, `prefers-reduced-motion` respected.
 - UI changes must be exercised in a real browser (Playwright E2E covers the critical paths; add a spec when you add a flow).
 
+## Working with AI agents
+
+This repo welcomes agent‑assisted contributions under the same rules as human ones — see **[`AGENTS.md`](./AGENTS.md)** ("Agent instructions"), which is binding on any AI agent working here. In short: branch → PR → both CI checks green; run every quality gate yourself and report only what you actually ran; verify UI in a real browser; never invent challenge data, showcase entries, people, metrics, or demo links; never commit secrets. If you're driving an agent, paste it the AGENTS.md rules (or point it at the repo) and check its claimed verification against the actual CI run.
+
 ## 3. Pull requests
 
 - One logical change per PR; describe what changed and how you verified it (commands + results, screenshots for UI).
