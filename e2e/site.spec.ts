@@ -8,6 +8,8 @@ test.describe("home", () => {
     await expect(page.getByRole("link", { name: /Browse the full schedule/i })).toBeVisible();
     await expect(page.getByText("39", { exact: true }).first()).toBeVisible();
     await expect(page.getByText("13", { exact: true }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: "unnamedcodes on X" }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /on X @unnamedcodes/i }).first()).toBeVisible();
   });
 });
 

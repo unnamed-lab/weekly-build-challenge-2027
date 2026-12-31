@@ -4,7 +4,8 @@ import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, X_URL } from "@/lib/site";
+import { XIcon } from "@/components/x-icon";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -91,17 +92,15 @@ export function SiteHeader() {
           className="flex min-h-11 items-center gap-3"
           aria-label={`${SITE_NAME} — Weekly Build Challenge 2027, home`}
         >
-          {/* eslint-disable-next-line @next/next/no-img-element -- static mascot avatar */}
-          <img
-            src="/mascot-head.png"
-            alt=""
-            width={40}
-            height={40}
-            className="h-10 w-10 rounded-full border-2 border-border bg-accent object-cover"
-          />
+          <span
+            aria-hidden
+            className="flex h-10 w-10 items-center justify-center rounded-lg border-2 border-border bg-accent font-mono text-sm font-bold text-accent-contrast shadow-[2px_2px_0_var(--hard-shadow)]"
+          >
+            UC
+          </span>
           <span className="leading-tight">
-            <span className="block font-serif text-base font-semibold sm:text-lg">
-              Unnamed Codes
+            <span className="block font-serif text-base font-bold tracking-tight sm:text-lg">
+              unnamedcodes
             </span>
             <span className="block font-mono text-[11px] tracking-wide text-muted uppercase">
               Weekly Build Challenge 2027
@@ -128,6 +127,15 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a
+            href={X_URL}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="unnamedcodes on X"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-border bg-surface text-foreground shadow-[2px_2px_0_var(--hard-shadow)] transition-colors hover:bg-surface-muted"
+          >
+            <XIcon className="h-4 w-4" />
+          </a>
           <ThemeToggle />
           <button
             type="button"

@@ -6,7 +6,7 @@ _Status: active (derived from the project brief §5 + the supplied Voxle/SoulSta
 
 - **Name:** Unnamed Codes — Weekly Build Challenge 2027
 - **Tagline:** One real app. Six days. Ship by Saturday.
-- **Mark:** the Unnamed Codes mascot (supplied character art) — head avatar in the header/footer, full-body sticker on the home hero and 404, head crop as the favicon/apple icon (orange tile), and embedded in generated share cards. Source art: `docs/mascot-source.png`; processed transparent derivatives: `public/mascot.png` (full body) and `public/mascot-head.png` (avatar/icon crop).
+- **Mark:** “UC” — bold black letters on an orange tile with a black border (site logo, favicon, apple icon, and share‑card headers). Brand lockup is lowercase `unnamedcodes`; X handle `@unnamedcodes`. The mascot character art is a supporting illustration only (home hero, 404, empty states, story share cards) — never the logo. Source art: `docs/mascot-source.png`; derivatives: `public/mascot.png`, `public/mascot-head.png`.
 - **Voice:** direct engineering-journal-meets-workshop-sticker energy. Short, specific, no marketing fluff, no fake numbers or testimonials.
 
 ## Palette (tokens in `src/app/globals.css`)

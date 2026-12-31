@@ -35,27 +35,6 @@ function mascotDataUri(
   return uri;
 }
 
-function mascotAvatar(size: number): ReactNode {
-  const uri = mascotDataUri("mascot-avatar.png");
-  if (!uri) return null;
-  return (
-    // eslint-disable-next-line @next/next/no-img-element -- data-URI mascot for Satori rendering
-    <img
-      src={uri}
-      alt=""
-      style={{
-        width: size,
-        height: size,
-        borderRadius: 999,
-        border: `5px solid ${INK}`,
-        background: ORANGE,
-        marginLeft: 16,
-        flexShrink: 0,
-      }}
-    />
-  );
-}
-
 /** Word-wrap into at most maxLines explicit lines (Satori under-budgets wrapped text height). */
 function wrapText(text: string, maxChars: number, maxLines: number): string[] {
   const words = text.split(/\s+/).filter(Boolean);
@@ -187,7 +166,6 @@ function challengeCard(challenge: ChallengeWithSlug, format: ShareFormat) {
           </div>
           <div style={{ display: "flex", alignItems: "center" }}>
             {pill(`${challenge.quarter} · ${challenge.platform}`, BLUE, "#FFFFFF", isStory ? 24 : 20)}
-            {mascotAvatar(88)}
           </div>
         </div>
 
@@ -386,8 +364,7 @@ function yearCard(format: ShareFormat) {
             <div style={{ display: "flex", flex: 1 }} />
             <div style={{ display: "flex", alignItems: "center" }}>
               {pill("39 Web · 13 Mobile", BLUE, "#FFFFFF", 19)}
-              {mascotAvatar(88)}
-            </div>
+              </div>
             <div style={{ fontFamily: "monospace", fontSize: 18, color: MUTED, marginTop: 14 }}>
               challenge.unnamedcodes.space
             </div>
@@ -477,7 +454,6 @@ function yearCard(format: ShareFormat) {
           </div>
           <div style={{ display: "flex", alignItems: "center" }}>
             {pill("52 weeks", LIME, INK, isStory ? 24 : 20)}
-            {mascotAvatar(88)}
           </div>
         </div>
 
