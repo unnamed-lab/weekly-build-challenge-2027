@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { RotateCcw, Search, SearchX } from "lucide-react";
+import { RotateCcw, Search, SearchX } from "@/components/icons";
 import {
   PLATFORMS,
   QUARTERS,

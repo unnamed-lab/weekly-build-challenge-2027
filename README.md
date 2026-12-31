@@ -23,7 +23,7 @@ Live site: **https://challenge.unnamedcodes.space**
 - **Next.js 16 (App Router) + React 19 + TypeScript (strict)**
 - **Tailwind CSS v4** with a neo-brutalist token system (graph-paper field, thick ink borders, hard offset shadows, candy orange/blue/lime/pink) in `src/app/globals.css`
 - **Archivo** display type + Inter body + JetBrains Mono labels via `next/font`
-- **Lucide** icons (plus a small inline GitHub mark — lucide dropped brand icons)
+- **Hugeicons** free stroke-rounded icons (plus inline GitHub and X brand marks)
 - **Zod** schema validation for the challenge dataset
 - **Vitest** unit tests (data invariants, slugs, Africa/Lagos status/countdown boundaries, filtering) and **Playwright** E2E (desktop + mobile projects)
 - No database, auth, or API keys — the challenge library is static, typed, locally maintained content (`src/lib/challenges-data.ts`, sourced verbatim from `docs/CHALLENGES_2027_SOURCE.ts`).

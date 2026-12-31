@@ -11,7 +11,7 @@ import {
   Share2,
   ShieldAlert,
   TriangleAlert,
-} from "lucide-react";
+} from "@/components/icons";
 import { CopySummary } from "@/components/copy-summary";
 import { GithubIcon as Github } from "@/components/github-icon";
 import { ShareCard } from "@/components/share-card";

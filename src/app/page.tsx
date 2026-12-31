@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CalendarRange, GitBranch, Presentation, Rocket } from "lucide-react";
+import { ArrowRight, CalendarRange, GitBranch, Presentation, Rocket } from "@/components/icons";
 import { ChallengeCard } from "@/components/challenge-card";
 import { CurrentChallengePanel } from "@/components/current-challenge-panel";
 import {

@@ -11,6 +11,7 @@ Neo-brutalist sticker UI, adapted from the supplied reference image (white graph
 - **Type:** Archivo display (`font-serif` utility name retained), Inter body, JetBrains Mono uppercase labels. Week numbers are oversized Archivo in accent.
 - **Field:** graph-paper grid via `body` background gradients (28px cells, blue-tinted in light, paper-tinted in dark).
 - **Themes:** class-based dark mode (`useSyncExternalStore` toggle + inline pre-paint script), `prefers-color-scheme` default, `prefers-reduced-motion` honored globally.
+- **Icons:** Hugeicons free stroke-rounded set through `src/components/icons.tsx`; GitHub and X brand marks remain inline SVGs. Preserve the existing icon sizes and token colors.
 - **Accessibility floor:** real `<button>`/`<a>`, visible 3px blue focus ring, ≥44px targets, labeled controls, AA contrast in both themes, skip-to-content link.
 - **Forbidden:** gradients-as-decoration, glassmorphism, glow, fake avatars/stats/testimonials, emoji-as-icons (one empty-state flag glyph is the sole exception and is decorative), `<div onClick>`.
 

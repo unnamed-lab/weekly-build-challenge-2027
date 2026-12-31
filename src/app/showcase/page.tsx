@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Presentation, Rocket } from "lucide-react";
+import { Presentation, Rocket } from "@/components/icons";
 import { GithubIcon as Github } from "@/components/github-icon";
 import { SHOWCASE_ENTRIES } from "@/lib/showcase";
 import { GITHUB_URL, SHOWCASE_ISSUE_URL } from "@/lib/site";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy, Download, Link2 } from "lucide-react";
+import { Check, Copy, Download, Link2 } from "@/components/icons";
 import { SHARE_FORMATS, type ShareFormat } from "@/lib/share-formats";
 import { SITE_URL } from "@/lib/site";
 import { cn } from "@/lib/utils";

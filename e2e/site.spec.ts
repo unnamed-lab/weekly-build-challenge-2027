@@ -112,6 +112,26 @@ test.describe("schedule and static pages", () => {
 });
 
 test.describe("navigation", () => {
+  test("theme and mobile navigation icons remain usable", async ({ page }) => {
+    // #given
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+    const themeButton = page.getByRole("button", { name: "Switch to dark theme" });
+    const menuButton = page.getByRole("button", { name: "Open navigation menu" });
+
+    // #when
+    await expect(themeButton.locator("svg")).toBeVisible();
+    await expect(menuButton.locator("svg")).toBeVisible();
+    await themeButton.click();
+    await menuButton.click();
+
+    // #then
+    await expect(page.locator("html")).toHaveClass(/dark/);
+    await expect(page.getByRole("button", { name: "Switch to light theme" }).locator("svg")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Close navigation menu" }).locator("svg")).toBeVisible();
+    await expect(page.getByRole("navigation", { name: "Mobile" })).toBeVisible();
+  });
+
   test("primary nav reaches every public route", async ({ page }) => {
     await page.goto("/");
     const menuButton = page.getByRole("button", { name: /navigation menu/i });
