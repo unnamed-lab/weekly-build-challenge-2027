@@ -1,4 +1,4 @@
-/** X (Twitter) brand mark as inline SVG — lucide-react no longer ships brand icons. */
+/** X (Twitter) brand mark as inline SVG — brand marks stay separate from UI icons. */
 export function XIcon({ className }: { className?: string }) {
   return (
     <svg

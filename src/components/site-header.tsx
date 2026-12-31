@@ -3,7 +3,7 @@
 import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "@/components/icons";
 import { SITE_NAME, X_URL } from "@/lib/site";
 import { XIcon } from "@/components/x-icon";
 import { cn } from "@/lib/utils";

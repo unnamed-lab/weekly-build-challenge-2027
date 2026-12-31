@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CalendarDays, MonitorSmartphone } from "lucide-react";
+import { ArrowRight, CalendarDays, MonitorSmartphone } from "@/components/icons";
 import {
   formatDateRange,
   type ChallengeStatus,

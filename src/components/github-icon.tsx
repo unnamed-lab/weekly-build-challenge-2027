@@ -1,5 +1,5 @@
 /**
- * GitHub brand mark as inline SVG (lucide-react no longer ships brand icons).
+ * GitHub brand mark as inline SVG (the icon library does not supply brand marks).
  * Accepts the same className prop as lucide icons.
  */
 export function GithubIcon({ className }: { className?: string }) {

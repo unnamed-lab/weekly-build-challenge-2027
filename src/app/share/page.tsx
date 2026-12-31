@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, Download } from "@/components/icons";
 import { CHALLENGES, formatDateRange } from "@/lib/challenges";
 import { SHARE_FORMATS } from "@/lib/share-formats";
 import { SITE_URL } from "@/lib/site";
