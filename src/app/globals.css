@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Neo-brutalist sticker system (reference: Voxle/SoulStage Dribbble shot):
+   graph-paper field, thick ink borders, hard offset shadows, candy blocks. */
+:root {
+  --background: #fbfbf6;
+  --foreground: #131310;
+  --surface: #ffffff;
+  --surface-muted: #eef2ff;
+  --border: #131310;
+  --accent: #ff6a00;
+  --accent-contrast: #131310;
+  --muted: #47473f;
+  --hard-shadow: #131310;
+  --grid-line: rgba(43, 75, 255, 0.11);
+  --candy-blue: #2b4bff;
+  --candy-lime: #b8f169;
+  --candy-pink: #f06bd8;
+}
+
+.dark {
+  --background: #171410;
+  --foreground: #f5efe2;
+  --surface: #231d15;
+  --surface-muted: #2d2619;
+  --border: #f5efe2;
+  --accent: #ff7a1a;
+  --accent-contrast: #171410;
+  --muted: #c9bfa9;
+  --hard-shadow: #000000;
+  --grid-line: rgba(245, 239, 226, 0.09);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-muted: var(--muted);
+  --color-candy-blue: var(--candy-blue);
+  --color-candy-lime: var(--candy-lime);
+  --color-candy-pink: var(--candy-pink);
+  --font-sans: var(--font-sans-next);
+  --font-serif: var(--font-display-next);
+  --font-mono: var(--font-mono-next);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--foreground);
+  font-family: var(--font-sans-next), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Chunky grotesque display (Archivo via --font-display-next). */
+.font-serif {
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--candy-blue);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--candy-lime);
+  color: #131310;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
