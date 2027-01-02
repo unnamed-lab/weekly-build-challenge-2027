@@ -75,8 +75,7 @@ export default function SchedulePage() {
                       </span>
                       <span>
                         <span className="block font-medium">{challenge.title}</span>
-                        <span className="mt-0.5 block text-xs text-muted">
-                          Mon {formatDate(challenge.startDate)} → Sat {formatDate(challenge.endDate)}
+                        <span className="mt-0.5 block text-xs text-muted">{formatDate(challenge.startDate)} → {formatDate(challenge.endDate)}
                         </span>
                       </span>
                       <span className="flex items-center gap-3">
